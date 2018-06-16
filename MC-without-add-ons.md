@@ -50,6 +50,18 @@ table, td, th {
 
 ***
 ### MC type A
+Fields:
+* Title
+* Question
+* MC_1
+* MC_2
+* MC_3
+* MC_4
+* MC_5
+* Answers
+* Sources
+* Extra 1
+
 Back Template
 ```javascript
 <script>
@@ -182,6 +194,14 @@ document.addEventListener("DOMContentLoaded", function() {setTimeout(function() 
 ```
 ***
 ### MC type E
+Fields:
+* Title
+* Statement a)
+* Statement b)
+* Answers
+* Sources
+* Extra 1
+
 Back Template
 ```javascript
 <script>
@@ -260,6 +280,17 @@ function onShowAnswer() {
 ```
 ***
 ### MC type Kprim
+Fields:
+* Title
+* Question
+* MC_1
+* MC_2
+* MC_3
+* MC_4
+* Answers
+* Sources
+* Extra 1
+
 Back Template
 ```javascript
 <script>
@@ -392,6 +423,18 @@ document.addEventListener("DOMContentLoaded", function() {setTimeout(function() 
 ```
 ***
 ### MC type wtf (this type is not in the reference document, so for lack of a better name, it's stuck with this)
+Fields:
+* Title
+* Question
+* MC_1
+* MC_2
+* MC_3
+* MC_4
+* MC_5
+* Answers
+* Sources
+* Extra 1
+
 Back Template
 ```javascript
 <script>
