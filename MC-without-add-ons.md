@@ -1,16 +1,27 @@
-These note types implement MC questions without the use of Python add-ons, which allows them to be used on mobile devices and on ankiweb.
+These note types implement MC questions without the use of Python add-ons, which allows them to be used on mobile devices and on ankiweb. As a tradeoff, it's a bit of a hack, since all the content is on the back of the cards.
 
 The cards use only html and javascript.
-
-It's a bit of a hack, since all the content is on the back of the cards.
 ***
-Front Template for all cards
+**Answers**<br />
+If five choices are presented, the Answers field must contain a string of five numbers (0 for wrong statements that should not be ticked or 1 for correct statements that should be ticked), separated by a single space, without leading or trailing spaces.<br />
+The JS code also uses the string you enter in the Answers field to determine the numer of answers to correct. If you want to create a question with only the answers "correct" or "wrong", type these in MC_1 and MC_2 and provide only two digits in  the Answer field.<br />
+As an example, if the statments in the fields MC_2 and MC_5 are correct, the Answers field should contain `0 1 0 0 1`.<br />
+Type A and Type E questions must have exactly on correct answer.
+
+For Type E questions it is a little different:<br />
+* `1 0 0 0 0` means Statement a) and Statement b) are correct, and Statement b) is the cause of Statement a)
+* `0 1 0 0 0` means Statement a) and Statement b) are correct, but Statement b) is not the cause of Statement a)
+* `0 0 1 0 0` means Statement a) is correct, Statement b) is incorrect
+* `0 0 0 1 0` means Statement a) is incorrect, Statement b) is correct
+* `0 0 0 0 1` means Statement a) and Statement b) are incorrect
+
+**Front Template for all cards**
 ```html
 click "Show Answer" to view the question
 <div class="hidden">{{Title}}</div>
 ```
 
-Styling for all cards
+**Styling for all cards**
 ```css
 .card {
  font-family: arial;
