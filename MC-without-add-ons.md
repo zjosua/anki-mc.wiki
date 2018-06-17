@@ -171,7 +171,7 @@ document.addEventListener("DOMContentLoaded", function() {setTimeout(function() 
 	<table style="boder: 1px solid black" id="qtable">
 		<tbody>
 			<tr>
-				<th></th><th>Aussage</th>
+				<th></th><th>Answers</th>
 			</tr>
 			{{#MC_1}}<tr>
 				<td style="text-align: center"><input name="MC_A" type="radio" value="1"></td>
@@ -252,33 +252,33 @@ function onShowAnswer() {
 
 {{#Title}}<h3 id="myH1">{{Title}}</h3>{{/Title}}
 {{#Statement a)}}<p>a) {{Statement a)}}</p>{{/Statement a)}}
-<p>weil</p>
+<p>because</p>
 {{#Statement b)}}<p>b) {{Statement b)}}</p>{{/Statement b)}}
 <form>
 	<table style="boder: 1px solid black" id="qtable">
 		<tbody>
 			<tr>
-				<th></th><th>Aussage</th>
+				<th></th><th>Answers</th>
 			</tr>
 			<tr>
 				<td style="text-align: center"><input name="MC_E" type="radio" value="1"></td>
-				<td>a) und b) sind richtig; b) als Begründung von a) richtig</td>
+				<td>Statement a) and Statement b) are correct, and Statement b) is the cause of Statement a)</td>
 			</tr>
 			<tr>
 				<td style="text-align: center"><input name="MC_E" type="radio" value="1"></td>
-				<td>a) und b) sind richtig; b) ist aber nicht die Begründung von a)</td>
+				<td>Statement a) and Statement b) are correct, but Statement b) is not the cause of Statement a)</td>
 			</tr>
 			<tr>
 				<td style="text-align: center"><input name="MC_E" type="radio" value="1"></td>
-				<td>a) richtig; b) falsch</td>
+				<td>Statement a) is correct, Statement b) is incorrect</td>
 			</tr>
 			<tr>
 				<td style="text-align: center"><input name="MC_E" type="radio" value="1"></td>
-				<td>a) falsch; b) richtig</td>
+				<td>Statement a) is incorrect, Statement b) is correct</td>
 			</tr>
 			<tr>
 				<td style="text-align: center"><input name="MC_E" type="radio" value="1"></td>
-				<td>a) falsch; b) falsch</td>
+				<td>Statement a) and Statement b) are incorrect</td>
 			</tr>
 		</tbody>
 	</table>
@@ -400,7 +400,7 @@ document.addEventListener("DOMContentLoaded", function() {setTimeout(function() 
 	<table style="boder: 1px solid black" id="qtable">
 		<tbody>
 			<tr>
-				<th>richtig</th><th>falsch</th><th>Aussage</th>
+				<th>correct</th><th>wrong</th><th>Statement</th>
 			</tr>
 			{{#MC_1}}<tr>
 				<td style="text-align: center"><input name="ans_1" type="radio" value="1"></td>
@@ -544,7 +544,7 @@ document.addEventListener("DOMContentLoaded", function() {setTimeout(function() 
 	<table style="boder: 1px solid black" id="qtable">
 		<tbody>
 			<tr>
-				<th></th><th>Aussage</th>
+				<th></th><th>Answers</th>
 			</tr>
 			{{#MC_1}}<tr>
 				<td style="text-align: center"><input name="MC_1" type="checkbox" value="1"></td>
