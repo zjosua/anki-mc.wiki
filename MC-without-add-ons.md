@@ -140,7 +140,7 @@ function onShowAnswer() {
 	
 	var atable = document.getElementById("qtable").cloneNode(true);
 	atable.setAttribute("id", "atable");
-	output.innerHTML = "richtige Antworten:<br />" + atable.outerHTML;
+	output.innerHTML = "correct answers:<br />" + atable.outerHTML;
 	
 	var qrows = document.getElementById("qtable").getElementsByTagName("tr");
 	var arows = document.getElementById("atable").getElementsByTagName("tr");
@@ -227,7 +227,7 @@ function onShowAnswer() {
 	
 	var atable = document.getElementById("qtable").cloneNode(true);
 	atable.setAttribute("id", "atable");
-	output.innerHTML = "richtige Antworten:<br />" + atable.outerHTML;
+	output.innerHTML = "correct answers:<br />" + atable.outerHTML;
 	
 	var qrows = document.getElementById("qtable").getElementsByTagName("tr");
 	var arows = document.getElementById("atable").getElementsByTagName("tr");
@@ -369,7 +369,7 @@ function onShowAnswer() {
 	
 	var atable = document.getElementById("qtable").cloneNode(true);
 	atable.setAttribute("id", "atable");
-	output.innerHTML = "richtige Antworten:<br />" + atable.outerHTML;
+	output.innerHTML = "correct answers:<br />" + atable.outerHTML;
 
 	var qrows = document.getElementById("qtable").getElementsByTagName("tr");
 	var arows = document.getElementById("atable").getElementsByTagName("tr");
@@ -513,7 +513,7 @@ function onShowAnswer() {
 	
 	var atable = document.getElementById("qtable").cloneNode(true);
 	atable.setAttribute("id", "atable");
-	output.innerHTML = "richtige Antworten:<br />" + atable.outerHTML;
+	output.innerHTML = "correct answers:<br />" + atable.outerHTML;
 	
 	var qrows = document.getElementById("qtable").getElementsByTagName("tr");
 	var arows = document.getElementById("atable").getElementsByTagName("tr");
