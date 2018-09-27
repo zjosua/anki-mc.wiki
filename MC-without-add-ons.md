@@ -6,7 +6,7 @@ The cards use only html and javascript.
 If five choices are presented, the Answers field must contain a string of five numbers (0 for wrong statements that should not be ticked or 1 for correct statements that should be ticked), separated by a single space, without leading or trailing spaces.<br />
 The JS code also uses the string you enter in the Answers field to determine the numer of answers to correct. If you want to create a question with only the answers "correct" or "wrong", type these in MC_1 and MC_2 and provide only two digits in  the Answer field.<br />
 As an example, if the statments in the fields MC_2 and MC_5 are correct, the Answers field should contain `0 1 0 0 1`.<br />
-Type A and Type E questions must have exactly on correct answer.
+Type A and Type E questions must have exactly one correct answer.
 
 For Type E questions it is a little different:<br />
 * `1 0 0 0 0` means Statement a) and Statement b) are correct, and Statement b) is the cause of Statement a)
